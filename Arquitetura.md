@@ -1,0 +1,1 @@
+Descreva a arquitetura do projeto
